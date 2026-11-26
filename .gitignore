@@ -1,0 +1,18 @@
+# Local credentials (keep example files trackable)
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Generated results
+redirect_results*.csv
+
+# macOS metadata
+.DS_Store
